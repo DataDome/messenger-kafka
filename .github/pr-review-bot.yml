@@ -1,0 +1,15 @@
+fallback_channel: C0293QNQDHN
+timeout: 30m
+max_turns: 1
+pick: random
+groups: all
+exempt_from_rotation: [chriscamicas, msicard-cras]
+skip_unavailable: true
+working_hours:
+  zone: Europe/Paris
+  start: '09:30'
+  end: '18:00'
+  days: [mon, tue, wed, thu, fri]
+  lunch:
+    start: '12:30'
+    end: '13:30'
