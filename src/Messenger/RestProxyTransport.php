@@ -66,7 +66,7 @@ class RestProxyTransport implements TransportInterface, MessageCountAwareInterfa
         $this->streamFactory = $streamFactory;
     }
 
-    public function get(): iterable
+    public function get(int $fetchSize = 1): iterable
     {
         throw new \Exception('Not implemented!');
     }
