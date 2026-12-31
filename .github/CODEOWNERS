@@ -1,5 +1,5 @@
-# Team dashboard is the default owner for everything in
-# this repo. Unless a later match takes precedence,
-# @DataDome/team-dashboard will be requested for
-# review when someone opens a pull request.
-*       @DataDome/team-dashboard
+# The backend team is the main owner of this repo, then the whole
+# Dashboard team. They are one rule, so a single approval from
+# either team satisfies the required review.
+
+*          @DataDome/Dashboard-Back @DataDome/team-dashboard
